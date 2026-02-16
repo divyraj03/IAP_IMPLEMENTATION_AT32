@@ -33,7 +33,7 @@ usr/main.o: ../usr/main.c \
  ../include/libraries/drivers/inc/at32f403a_407_misc.h \
  ../include/libraries/drivers/inc/at32f403a_407_usb.h \
  ../include/libraries/drivers/inc/at32f403a_407_emac.h \
- ../include/at32f403a_407_clock.h ../include/main.h
+ ../include/at32f403a_407_clock.h
 ../include/libraries/cmsis/cm4/device_support/at32f403a_407.h:
 ../include/libraries/cmsis/cm4/core_support/core_cm4.h:
 ../include/libraries/cmsis/cm4/core_support/cmsis_version.h:
@@ -69,4 +69,3 @@ usr/main.o: ../usr/main.c \
 ../include/libraries/drivers/inc/at32f403a_407_usb.h:
 ../include/libraries/drivers/inc/at32f403a_407_emac.h:
 ../include/at32f403a_407_clock.h:
-../include/main.h:

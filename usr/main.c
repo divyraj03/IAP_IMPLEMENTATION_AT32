@@ -102,13 +102,6 @@ flash_status_type set_iap_flag(uint32_t value);
 void jump_to_app(void);
 flash_status_type flash_program_block(uint32_t addr, const uint8_t *data, uint32_t len);
 void enter_iap_mode(void);
-
-// === SysTick 1ms ==============================================================
-
-void SysTick_Handler(void) {
-    system_tick++;
-}
-
 // === Main =====================================================================
 
 int main(void) {
